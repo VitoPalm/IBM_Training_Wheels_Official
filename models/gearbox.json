@@ -1,0 +1,97 @@
+{
+  "created_unix": 1780923253.4218512,
+  "description": "Exact normal-driving Ahoora RPM gearbox thresholds from Cognitia source.",
+  "fit": {
+    "hold_ticks": 0,
+    "method": "ahoora_rpm"
+  },
+  "gears": {
+    "1": {
+      "upshift": {
+        "rpm": 9500.0,
+        "source": "DriverControllerHelperE6.gearUp",
+        "speed_kmh": 0.0
+      }
+    },
+    "2": {
+      "downshift": {
+        "rpm": 3300.0,
+        "source": "DriverControllerHelperE6.gearDown",
+        "speed_kmh": -1.0
+      },
+      "upshift": {
+        "rpm": 9500.0,
+        "source": "DriverControllerHelperE6.gearUp",
+        "speed_kmh": 0.0
+      }
+    },
+    "3": {
+      "downshift": {
+        "rpm": 6200.0,
+        "source": "DriverControllerHelperE6.gearDown",
+        "speed_kmh": -1.0
+      },
+      "upshift": {
+        "rpm": 9500.0,
+        "source": "DriverControllerHelperE6.gearUp",
+        "speed_kmh": 0.0
+      }
+    },
+    "4": {
+      "downshift": {
+        "rpm": 7000.0,
+        "source": "DriverControllerHelperE6.gearDown",
+        "speed_kmh": -1.0
+      },
+      "upshift": {
+        "rpm": 9500.0,
+        "source": "DriverControllerHelperE6.gearUp",
+        "speed_kmh": 0.0
+      }
+    },
+    "5": {
+      "downshift": {
+        "rpm": 7300.0,
+        "source": "DriverControllerHelperE6.gearDown",
+        "speed_kmh": -1.0
+      },
+      "upshift": {
+        "rpm": 9500.0,
+        "source": "DriverControllerHelperE6.gearUp",
+        "speed_kmh": 0.0
+      }
+    },
+    "6": {
+      "downshift": {
+        "rpm": 7700.0,
+        "source": "DriverControllerHelperE6.gearDown",
+        "speed_kmh": -1.0
+      }
+    }
+  },
+  "hold_ticks": 0,
+  "method": "ahoora_rpm",
+  "rpm_scale": 21000.0,
+  "source": {
+    "class": "ahuraDriver.SpeedControllerE6.calculateGear",
+    "gear_down_rpm": [
+      0.0,
+      3300.0,
+      6200.0,
+      7000.0,
+      7300.0,
+      7700.0
+    ],
+    "gear_up_rpm": [
+      9500.0,
+      9500.0,
+      9500.0,
+      9500.0,
+      9500.0,
+      0.0
+    ],
+    "stuck_behavior": "not modeled; normal clean-lap path only"
+  },
+  "speed_scale_kmh": 300.0,
+  "version": "simple_gearbox_v1"
+}

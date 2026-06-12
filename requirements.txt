@@ -1,0 +1,4 @@
+numpy>=1.24
+torch>=2.0
+ipykernel>=6.0
+jupyterlab>=4.0
